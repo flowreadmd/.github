@@ -1,3 +1,7 @@
+# Flow · Open-source Markdown tools
+
+Read local Markdown files with **Flow Reader**, or convert copied rich text to editable Markdown with **Flow Paste**. These are two MIT-licensed browser tools; **Flow for Mac** is a separate app for keeping notes in a local library.
+
 <a href="https://flowreadmd.com/?utm_source=github&amp;utm_medium=profile&amp;utm_campaign=flow"><img width="100%" src="https://raw.githubusercontent.com/flowreadmd/.github/main/profile/flow.png" alt="Flow — Read, capture and keep Markdown"></a>
 
 <p align="center">
@@ -6,19 +10,21 @@
   <a href="https://flowreadmd.com/v2/zh/#tools">简体中文</a>
 </p>
 
-## Open-source Markdown tools
+## Choose a tool
 
-Flow builds two browser tools for Markdown. **Flow Reader** is a local Markdown viewer with Mermaid diagrams and math. **Flow Paste** is an HTML to Markdown converter for web pages, Word tables and AI answers. Both offer 16 interface languages and run locally in the browser.
+Both tools offer 16 interface languages. File reading and clipboard conversion run locally in the browser.
 
 [在线阅读 Markdown](https://flowreadmd.com/reader/zh/?utm_source=github&utm_medium=profile&utm_campaign=reader) · [网页、表格和 AI 回答转 Markdown](https://flowreadmd.com/paste/zh/?utm_source=github&utm_medium=profile&utm_campaign=paste)
 
 | [Flow Reader](https://github.com/flowreadmd/markdown-reader) | [Flow Paste](https://github.com/flowreadmd/paste-to-markdown) |
 | --- | --- |
 | [![Read with an outline, formulas and diagrams](https://raw.githubusercontent.com/flowreadmd/markdown-reader/main/examples/reader-en.png)](https://flowreadmd.com/reader/?utm_source=github&utm_medium=profile&utm_campaign=reader) | [![Convert rich text to Markdown](https://raw.githubusercontent.com/flowreadmd/paste-to-markdown/main/media/result-en.png)](https://flowreadmd.com/paste/?utm_source=github&utm_medium=profile&utm_campaign=paste) |
-| Open a local folder, jump between headings and follow links across notes. | Paste a table or an AI answer, edit the Markdown and download a clean file. |
+| **Input:** local `.md` files or a folder. **Result:** a reading view with an outline, Mermaid diagrams, LaTeX math and links across notes; original files stay unchanged. | **Input:** formatted text copied from a web page, Word table or AI answer. **Result:** editable Markdown to copy or download as a `.md` file. |
 | [Read Markdown online ↗](https://flowreadmd.com/reader/?utm_source=github&utm_medium=profile&utm_campaign=reader) | [Convert to Markdown ↗](https://flowreadmd.com/paste/?utm_source=github&utm_medium=profile&utm_campaign=paste) |
 
-Both tools run in your browser. Try the built-in samples or run either project locally.
+Try the [Reader diagram-and-math sample](https://flowreadmd.com/reader/en/?demo=transformer&utm_source=github&utm_medium=profile&utm_campaign=reader), or open Paste and choose **Table** to compare the Markdown with its preview. Paste reads the clipboard; it does not fetch an entire chat from a shared conversation URL or upload a `.docx` file.
+
+To build, self-host or contribute, start with each repository's [Reader instructions](https://github.com/flowreadmd/markdown-reader#run-locally) or [Paste instructions](https://github.com/flowreadmd/paste-to-markdown#run-locally).
 
 ## Keep your notes on Mac
 
